@@ -1,0 +1,9 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Keydrill</title>
+<link href="https://fonts.googleapis.com/css2?family=Chivo:wght@500;800&family=Chivo+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><div class="logo"><b>key</b>drill</div><button id="theme" aria-label="Toggle theme">◐</button></header>
+<main><div class="live"><div class="stat"><b id="wpm">0</b><span>wpm</span></div><div class="stat"><b id="acc">100</b><span>accuracy %</span></div><div class="stat"><b id="prog">0</b><span>of <i id="tot"></i> chars</span></div></div>
+<div id="text" class="text" tabindex="0" aria-label="Typing area"></div>
+<div class="bar"><button id="new" class="go">New text</button><button id="drill">Drill weak keys</button><span class="hint">Click the text and start typing.</span></div>
+<div class="card"><h2>Weak keys</h2><div id="weak" class="weak"></div></div></main>
+<script type="module" src="app.js"></script></body></html>
